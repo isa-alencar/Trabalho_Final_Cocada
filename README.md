@@ -4,6 +4,8 @@ Implementação do problema de luminosidade do livro Applied Linear Algebra do B
 To-do:
 [ X ] resolver problema reduzido
 [ X ] desenvolver gráfico de cor da luminosidade
-[] resolver problema normal
+[ X ] resolver problema normal
+[] fazer func para dar display no heatmap
 [] elaborar explicação elaborada do problema normal
+[] modelar problema "natalino"
 
