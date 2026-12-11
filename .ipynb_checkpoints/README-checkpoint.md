@@ -5,7 +5,7 @@ To-do:
 [ X ] resolver problema reduzido
 [ X ] desenvolver gráfico de cor da luminosidade
 [ X ] resolver problema normal
-[] fazer func para dar display no heatmap
-[] elaborar explicação elaborada do problema normal
-[] modelar problema "natalino"
+[ X ] fazer func para dar display no heatmap
+[ X ] elaborar explicação elaborada do problema normal
+[ X ] modelar problema "natalino"
 
